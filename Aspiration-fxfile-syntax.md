@@ -50,25 +50,6 @@ dramatis personae
  u v w x y z ETC
 ```
 
-lexer finite state machine
---------------------------
-
-```
-▀	▁	▂	▃	▄	▅	▆	▇	█	▉	▊	▋	▌	▍	▎	▏
-▐	░	▒	▓	▔	▕	▖	▗	▘	▙	▚	▛	▜	▝	▞	▟
-
-
-▛▀▀▀▀▀▀▀▜
-▌initial▐
-▙▄▄▄▄▄▄▄▟
-
-▛▀▀▀▀▀▀▀▀▜
-▌indented▐
-▙▄▄▄▄▄▄▄▄▟
-
-
-```
-
 tokens
 ------
 
