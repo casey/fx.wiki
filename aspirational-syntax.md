@@ -30,7 +30,7 @@
 fx grammar
 ==========
 
-FX recognizes a wierd language of conditions and actions.
+FX recognizes a weird language of conditions and actions.
 
 dramatis personae
 -----------------
